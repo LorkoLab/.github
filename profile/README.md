@@ -21,9 +21,9 @@
 
 ## About · Hakkımızda
 
-**EN** — **LorkoLab** (`@lorkolab`) is an independent game and application studio founded by **Emre Korkmaz (Vvarnok)** in **İzmir, Türkiye**. We build tight, enjoyable 2D games and focused everyday utility apps with clean geometry, clear interfaces, and multilingual accessibility.
+**EN** — **LorkoLab** (`@lorkolab`) is an independent game and application studio founded by **Emre Korkmaz** in **İzmir, Türkiye**. We build tight, enjoyable 2D games and focused everyday utility apps with clean geometry, clear interfaces, and multilingual accessibility.
 
-**TR** — **LorkoLab** (`@lorkolab`), **Emre Korkmaz (Vvarnok)** tarafından **İzmir, Türkiye**'de kurulan bağımsız bir oyun ve uygulama stüdyosudur. Yalın geometri, anlaşılır arayüzler ve çok dilli erişilebilirlik odaklı, keyifli 2D oyunlar ve günlük hayatta işe yarayan uygulamalar geliştiriyoruz.
+**TR** — **LorkoLab** (`@lorkolab`), **Emre Korkmaz** tarafından **İzmir, Türkiye**'de kurulan bağımsız bir oyun ve uygulama stüdyosudur. Yalın geometri, anlaşılır arayüzler ve çok dilli erişilebilirlik odaklı, keyifli 2D oyunlar ve günlük hayatta işe yarayan uygulamalar geliştiriyoruz.
 
 ---
 

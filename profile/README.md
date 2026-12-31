@@ -1,12 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://lorkolab.github.io/assets/lorkolab-lockup.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://lorkolab.github.io/assets/lorkolab-lockup.svg">
-  <img alt="LORKO LAB" src="https://lorkolab.github.io/assets/lorkolab-lockup.svg" width="320">
-</picture>
+<img alt="LORKO LAB" src="https://lorkolab.github.io/assets/lorkolab-logo.jpg" width="140">
 
-<br/>
+# LORKO LAB
 
 **Games people enjoy. Apps you use.**  
 *İnsanların eğlendiği oyunlar ve işine yarayan uygulamalar yapmak için varız.*  
@@ -33,11 +29,11 @@
 
 ## Catalog · Projeler
 
-| Project / Proje | Category / Kategori | Platform | Status / Durum | Details / Detaylar |
-| :--- | :--- | :--- | :--- | :--- |
-| **Block Pulse: Puzzle Blast** | 2D Block Puzzle Game | Android | `Closed Testing` | Fast, fun 2D block puzzle · 10 languages (incl. Arabic RTL) · Ad-supported |
-| **Sleeper: Spy Party Game** | Offline Social Deduction | Android | `In Development` | 10-language offline pass-and-play spy party game · `io.github.lorkolab.sleeper` |
-| **Nort** | Productivity & Notes | Android | `Closed Testing` | Personal productivity and note-taking app focused on clarity and speed |
+| Icon | Project / Proje | Category / Kategori | Platform | Status / Durum | Details / Detaylar |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| <img src="https://lorkolab.github.io/assets/block-pulse-icon.png" alt="Block Pulse: Puzzle Blast" width="44"> | **Block Pulse: Puzzle Blast** | 2D Block Puzzle Game | Android | `Closed Testing` | Fast, fun 2D block puzzle · 10 languages (incl. Arabic RTL) · Ad-supported |
+| <img src="https://lorkolab.github.io/assets/sleeper-icon.png" alt="Sleeper: Spy Party Game" width="44"> | **Sleeper: Spy Party Game** | Offline Social Deduction | Android | `In Development` | 10-language offline pass-and-play spy party game · `io.github.lorkolab.sleeper` |
+| <img src="https://lorkolab.github.io/assets/nort-icon.jpg" alt="Nort" width="44"> | **Nort** | Productivity & Notes | Android | `Closed Testing` | Personal productivity and note-taking app focused on clarity and speed |
 
 ---
 
